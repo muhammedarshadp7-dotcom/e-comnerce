@@ -1,0 +1,314 @@
+/* NEW ARRIVALS SECTION */
+
+.new-arrivals {
+  padding: 80px 8%;
+  background: #ffffff;
+}
+
+/* SECTION HEADER */
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.section-tag {
+  color: #789b36;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-header h2 {
+  font-size: 42px;
+  color: #073d3b;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.section-header h2 span {
+  color: #b9f34a;
+}
+
+.section-header p {
+  color: #777777;
+  font-size: 15px;
+}
+
+/* VIEW ALL BUTTON */
+
+.view-all-btn {
+  padding: 13px 22px;
+  border: 1px solid #073d3b;
+  background: white;
+  color: #073d3b;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.view-all-btn:hover {
+  background: #073d3b;
+  color: white;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #00000010;
+}
+
+/* PRODUCT IMAGE AREA */
+
+.product-image {
+  height: 270px;
+  background: #f3f5f4;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #b9f34a;
+  color: #073d3b;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 20px;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: none;
+  background: white;
+  color: #073d3b;
+  font-size: 23px;
+  z-index: 2;
+}
+
+.shoe-placeholder {
+  font-size: 115px;
+  transform: rotate(-15deg);
+  transition: 0.4s;
+}
+
+.product-card:hover .shoe-placeholder {
+  transform: rotate(-15deg) scale(1.12);
+}
+
+/* ADD TO CART */
+
+.quick-add-btn {
+  position: absolute;
+  bottom: -50px;
+  left: 15px;
+  right: 15px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: #073d3b;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.product-card:hover .quick-add-btn {
+  bottom: 15px;
+}
+
+/* PRODUCT DETAILS */
+
+.product-info {
+  padding: 20px;
+}
+
+.product-category {
+  color: #888888;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.product-info h3 {
+  color: #111111;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.product-rating {
+  color: #555555;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.product-rating span {
+  color: #f5a623;
+}
+
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.product-price strong {
+  color: #073d3b;
+  font-size: 18px;
+}
+
+.product-price del {
+  color: #999999;
+  font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .new-arrivals {
+    padding: 60px 5%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .new-arrivals {
+    padding: 50px 5%;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .section-header h2 {
+    font-size: 32px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .product-image {
+    height: 280px;
+  }
+}
+
+.wishlist-btn.wishlisted {
+  color: #e63946;
+  background: #ffffff;
+}
+/* PRODUCT IMAGE AREA */
+
+.product-image {
+  height: 270px;
+  background: #f3f5f4;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ACTUAL PRODUCT IMAGE */
+
+.product-image-link {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrival-shoe-image {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  object-fit: contain;
+  transition: transform 0.4s;
+}
+
+.product-card:hover .arrival-shoe-image {
+  transform: scale(1.08);
+}
+
+/* FALLBACK ICON */
+
+.shoe-placeholder {
+  font-size: 115px;
+  transform: rotate(-15deg);
+  transition: 0.4s;
+}
+
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 5;
+  background: #b9f34a;
+  color: #073d3b;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.out-of-stock-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #d93636;
+  color: #ffffff;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 3;
+}
+
+.quick-add-btn:disabled {
+  background: #999999;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.out-of-stock-badge {
+  top: 55px !important;
+  left: 12px;
+}

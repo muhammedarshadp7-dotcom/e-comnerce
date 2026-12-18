@@ -1,0 +1,10 @@
+
+/* HOME SECTION SCROLL OFFSET */
+
+#hero,
+#collections,
+#new-arrivals,
+#reviews,
+#contact {
+  scroll-margin-top: 80px;
+}

@@ -1,0 +1,229 @@
+
+/* COLLECTIONS SECTION */
+
+.collections {
+  padding: 80px 8%;
+  background: #f3f5f4;
+}
+
+/* HEADER */
+
+.collections-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.collections-tag {
+  color: #789b36;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.collections-header h2 {
+  color: #073d3b;
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.collections-header h2 span {
+  color: #b9f34a;
+}
+
+.collections-header p {
+  color: #777777;
+  font-size: 15px;
+}
+
+/* MANUAL SLIDER */
+
+.collections-slider {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.collections-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.collections-slider:active {
+  cursor: grabbing;
+}
+
+.collections-track {
+  display: flex;
+  width: max-content;
+}
+
+.collections-slide-group {
+  display: flex;
+  align-items: stretch;
+  gap: 25px;
+  padding-right: 25px;
+}
+
+/* CARD WIDTH */
+
+.collections-slide-group .collection-card {
+  flex: 0 0 340px;
+  width: 340px;
+}
+
+/* CARD */
+
+.collection-card {
+  min-height: 330px;
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.collection-card:hover {
+  transform: translateY(-7px);
+}
+
+/* CARD BACKGROUNDS */
+
+.collection-card.running {
+  background: #dce9e5;
+}
+
+.collection-card.streetwear {
+  background: #073d3b;
+}
+
+.collection-card.lifestyle {
+  background: #e8e8d9;
+}
+
+/* CONTENT */
+
+.collection-content {
+  position: relative;
+  z-index: 2;
+  max-width: 210px;
+}
+
+.collection-label {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  color: #789b36;
+}
+
+.streetwear .collection-label {
+  color: #b9f34a;
+}
+
+.collection-content h3 {
+  font-size: 30px;
+  margin: 15px 0 10px;
+  color: #073d3b;
+}
+
+.streetwear .collection-content h3 {
+  color: #ffffff;
+}
+
+.collection-content p {
+  color: #626e69;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.streetwear .collection-content p {
+  color: #d0dedb;
+}
+
+/* BUTTON */
+
+.collection-btn {
+  padding: 11px 18px;
+  border: none;
+  background: #073d3b;
+  color: white;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.streetwear .collection-btn {
+  background: #b9f34a;
+  color: #073d3b;
+}
+
+.collection-btn span {
+  margin-left: 7px;
+}
+
+.collection-btn:hover {
+  transform: translateX(4px);
+}
+
+/* VISUAL */
+
+.collection-visual {
+  position: absolute;
+  right: -15px;
+  bottom: 15px;
+  font-size: 140px;
+  transform: rotate(-25deg);
+  opacity: 0.9;
+  transition: 0.4s;
+}
+
+.collection-card:hover .collection-visual {
+  transform: rotate(-15deg) scale(1.1);
+}
+
+.streetwear .collection-visual {
+  opacity: 0.85;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .collections {
+    padding: 60px 5%;
+  }
+
+  .collections-slide-group .collection-card {
+    flex: 0 0 300px;
+    width: 300px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .collections {
+    padding: 50px 5%;
+  }
+
+  .collections-header h2 {
+    font-size: 32px;
+  }
+
+  .collections-slide-group .collection-card {
+    flex: 0 0 280px;
+    width: 280px;
+  }
+
+  .collection-card {
+    min-height: 300px;
+  }
+
+  .collection-visual {
+    font-size: 120px;
+  }
+}

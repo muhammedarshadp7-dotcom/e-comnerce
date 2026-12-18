@@ -1,0 +1,141 @@
+
+/* PROMO BANNER */
+
+.promo-banner {
+  margin: 70px 8%;
+  min-height: 300px;
+  background: #073d3b;
+  border-radius: 25px;
+  padding: 55px 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CONTENT */
+
+.promo-content {
+  width: 100%;
+  max-width: 750px;
+  position: relative;
+  z-index: 2;
+}
+
+.promo-tag {
+  display: inline-block;
+  background: #b9f34a;
+  color: #073d3b;
+  padding: 9px 18px;
+  border-radius: 25px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.promo-content h2 {
+  font-size: 46px;
+  color: white;
+  line-height: 1.2;
+  margin: 25px 0 18px;
+  font-weight: 800;
+}
+
+.promo-content h2 span {
+  color: #b9f34a;
+}
+
+.promo-content p {
+  color: #d0dedb;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* FLOATING BACKGROUND SHAPE */
+
+.promo-banner::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  background: #164e49;
+  border: 1px solid #2d625d;
+  border-radius: 50%;
+  top: -100px;
+  right: 8%;
+  opacity: 0.8;
+  animation: floatingShape 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.promo-banner::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: #b9f34a;
+  border-radius: 50%;
+  bottom: -95px;
+  left: 12%;
+  opacity: 0.12;
+  animation: floatingShape 8s ease-in-out infinite reverse;
+  pointer-events: none;
+}
+
+@keyframes floatingShape {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(25px) rotate(15deg);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .promo-banner {
+    margin: 50px 5%;
+    padding: 45px;
+    min-height: 280px;
+  }
+
+  .promo-content h2 {
+    font-size: 38px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .promo-banner {
+    padding: 45px 25px;
+    margin: 40px 5%;
+    min-height: 260px;
+    border-radius: 20px;
+  }
+
+  .promo-content {
+    width: 100%;
+  }
+
+  .promo-content h2 {
+    font-size: 32px;
+    margin: 20px 0 15px;
+  }
+
+  .promo-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .promo-tag {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "products": [
+    {
+      "name": "ADIDAS VIRGINIA JELLYFISH",
+      "category": "Men",
+      "price": 5499,
+      "rating": 4.9,
+      "description": "A timeless classic offering iconic style and all day comfort",
+      "image": "https://limitededt.in/cdn/shop/files/KH6728-1_7d707470-405a-43c7-8c84-2c2c06216bea.jpg?v=1791793343&width=2048",
+      "stock": 8,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "name": "ONITSUKA TIGER MEXICO 66",
+      "category": "Unisex",
+      "price": 2799,
+      "rating": 4.6,
+      "description": "Modern sneakers designed for street fashion.",
+      "image": "https://images.asics.com/is/image/asics/1183C102_751_SR_RT_GLB?qlt=80&wid=1280&hei=1452&bgc=255,255,255&resMode=bisharp",
+      "stock": 13
+    },
+    {
+      "id": 3,
+      "name": "ADIDAS ORIGINALS SAMBA",
+      "category": "Men",
+      "price": 4299,
+      "rating": 4.9,
+      "description": "Lightweight shoes with extra comfort.",
+      "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/011744ef273d4a66b9cc880b980340a2_9366/Samba_OG_Shoes_White_ID0478_01_standard.jpg",
+      "stock": 11
+    },
+    {
+      "id": 4,
+      "name": "PUMA SPEEDCAT BALLET Women's",
+      "category": "Women",
+      "price": 2499,
+      "rating": 4.7,
+      "description": "Classic everyday sneakers.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhCaOzA2KMnNqvKZJ8BfYgUNPNJrtaD5dOL11zDX59s_L6vFGD-NrODz8&s=10",
+      "stock": 24
+    },
+    {
+      "id": 5,
+      "name": "CONVERSE CHUNK TAYLOR",
+      "category": "Unisex",
+      "price": 3199,
+      "rating": 4.5,
+      "description": "Stylish sneakers for everyday outfits.",
+      "image": "https://converse.in/cdn/shop/files/a00811c_a_107x1-web.jpg?v=1785503430",
+      "stock": 18
+    },
+    {
+      "id": 6,
+      "name": "NEW BALANCE WOMEN 500",
+      "category": "Women",
+      "price": 1999,
+      "rating": 4.6,
+      "description": "Simple and lightweight everyday shoes.",
+      "image": "https://images-static.nykaa.com/media/catalog/product/tr:h-800,w-800,cm-pad_resize/3/2/32fc8f6gw500wn1_2.jpg",
+      "stock": 30
+    },
+    {
+      "id": 7,
+      "name": "AIR JORDAN RETRO 4",
+      "category": "Men",
+      "price": 3399,
+      "rating": 4.5,
+      "description": "A timeless classic offering iconic style and all day comfort",
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/3/0/30a2302Nike-HV0823-108_3.jpg?rnd=20200526195200&tr=w-1080",
+      "stock": 25
+    },
+    {
+      "id": 9,
+      "name": "NIKE WOMEN'S AIR MAX MOTO 2K",
+      "category": "Women",
+      "price": 1924,
+      "rating": 4.6,
+      "description": "Simple and lightweight everyday shoes.",
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/c/d/cd7f033Nike-HQ2056-116_3.jpg?rnd=20200526195200&tr=w-1080",
+      "stock": 30,
+      "createdAt": "2026-12-17T15:36:15.391Z",
+      "updatedAt": "2026-12-17T15:36:15.391Z"
+    },
+    {
+      "id": 10,
+      "name": "PUMA BLKTOP RIDER",
+      "category": "Unisex",
+      "price": 2499,
+      "rating": 4.6,
+      "description": "Simple and lightweight everyday shoes.",
+      "image": "https://warehousestore.in/cdn/shop/files/398164_02_sv03.jpg?v=1766494194&width=1946",
+      "stock": 30
+    },
+    {
+      "name": "NIKE AIR MAX MUSE WOMEN's ",
+      "category": "Women",
+      "price": 3499,
+      "rating": 4.6,
+      "description": "Simple and lightweight everyday shoes.",
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-FV1920-001_3.jpg?rnd=20200526195200&tr=w-1080",
+      "stock": 30,
+      "id": 11,
+      "createdAt": "2026-12-16T15:01:10.106Z",
+      "updatedAt": "2026-12-16T15:01:10.106Z"
+    },
+    {
+      "id": 12,
+      "name": "NEW BALANCE ATHLETIC & CASSUAL",
+      "category": "Men",
+      "price": 2999,
+      "rating": 4.6,
+      "description": "Simple and lightweight everyday shoes.",
+      "image": "https://nb.scene7.com/is/image/NB/u90601bv_nb_02_i?$pdpflexf2$&wid=440&hei=440",
+      "stock": 30
+    },
+    {
+      "name": "NIKE AIRFORCE 1",
+      "category": "Men",
+      "price": 2999,
+      "rating": 4.5,
+      "description": "casual daily wear perfect for men ",
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-CW2288-111_4.jpg?rnd=20200526195200&tr=w-1080",
+      "stock": 12,
+      "id": 13
+    },
+    {
+      "name": "ADIDAS GRAND COURT 2.0",
+      "category": "Men",
+      "price": 1599,
+      "rating": 4.5,
+      "description": "perfect foe men's daily use",
+      "image": "https://assets.adidas.com/images/w_500,f_auto,q_auto/7e97ac38f4a84133aeda0f1994f7c3f4_faec/GRAND_COURT_2.0_SHOES_White_ID4465_db01_00_standard.jpg",
+      "stock": 15,
+      "id": 14
+    },
+    {
+      "id": 8,
+      "name": "NIKE DUNK LOW RETRO",
+      "category": "Unisex",
+      "price": 3199,
+      "rating": 4.3,
+      "description": "Stylish sneakers for everyday outfits.",
+      "image": "https://images.vegnonveg.com/resized/1020X1200/14548/nike-dunk-low-retro-premium-anthraciteblack-iron-grey-694f47bbc0eb4.jpg?format=webp",
+      "stock": 18
+    },
+    {
+      "name": "abc",
+      "category": "Men",
+      "price": 4999,
+      "rating": 4.5,
+      "description": "asddfghjkl",
+      "image": "https://www.bing.com/search?pglt=299&q=shoe+images+nike&cvid=771ce3d9df5f4bdfa0d13d1ac96ad615&gs_lcrp=EgRlZGdlKgkIABBFGDsY-QcyCQgAEEUYOxj5BzIGCAEQABhAM",
+      "stock": 10,
+      "createdAt": "2026-12-18T10:33:06.095Z",
+      "updatedAt": "2026-12-18T10:33:06.095Z",
+      "id": 15
+    }
+  ],
+  "users": [
+    {
+      "name": "arshad",
+      "email": "muhammedarshadp7@gmail.com",
+      "password": "12345678",
+      "id": 1,
+      "blocked": false
+    },
+    {
+      "name": "abu",
+      "email": "abu@gmail.com",
+      "password": "12345678",
+      "id": 8,
+      "blocked": false
+    },
+    {
+      "name": "arshu",
+      "email": "arshu@gmail.com",
+      "password": "12345678",
+      "id": 9,
+      "blocked": false
+    },
+    {
+      "name": "arshad3",
+      "email": "arshad3@gmail.com",
+      "password": "12345678",
+      "id": 10
+    }
+  ],
+  "orders": [
+    {},
+    {
+      "userId": 1,
+      "customer": {
+        "fullName": "arshad",
+        "email": "arshad@gmail.com",
+        "phone": "0987654321",
+        "address": "ygfkvbkblj",
+        "city": "yygfjvkhbkj",
+        "pincode": "676122"
+      },
+      "items": [
+        {
+          "id": 2,
+          "name": "ONITSUKA TIGER MEXICO 66 SD",
+          "price": 2799,
+          "image": "https://assets.myntassets.com/assets/images/11413468/2020/2/5/12274c1e-115c-47ab-8e2f-bbaffcba34001580882358421-Onitsuka-Tiger-Unisex-Yellow-Sneakers-5341580882356826-2.jpg",
+          "selectedSize": 8,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2799,
+      "delivery": 0,
+      "total": 2799,
+      "status": "Shipped",
+      "createdAt": "2026-12-03T05:31:20.663Z",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "customer": {
+        "fullName": "arshad",
+        "email": "arshad@gmail.com",
+        "phone": "3456789012",
+        "address": "gfhfjhgfkhg",
+        "city": "yygfjvkhbkj",
+        "pincode": "676123"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "ADIDAS VIRGINIA JELLYFISH",
+          "price": 3499,
+          "image": "https://limitededt.in/cdn/shop/files/KH6728-1_7d707470-405a-43c7-8c84-2c2c06216bea.jpg?v=1791793343&width=2048",
+          "selectedSize": 8,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 3499,
+      "delivery": 0,
+      "total": 3499,
+      "status": "Placed",
+      "createdAt": "2026-12-05T09:31:11.422Z",
+      "id": 8
+    },
+    {
+      "userId": 1,
+      "customer": {
+        "fullName": "arshad",
+        "email": "arshad@gmail.com",
+        "phone": "9745207781",
+        "address": "awertyui",
+        "city": "sffghju",
+        "pincode": "676122"
+      },
+      "items": [
+        {
+          "id": 2,
+          "name": "ONITSUKA TIGER MEXICO 66 SD",
+          "price": 2799,
+          "image": "https://images.asics.com/is/image/asics/1183C102_751_SR_RT_GLB?qlt=80&wid=1280&hei=1452&bgc=255,255,255&resMode=bisharp",
+          "selectedSize": 8,
+          "quantity": 1
+        },
+        {
+          "id": 1,
+          "name": "ADIDAS VIRGINIA JELLYFISH",
+          "price": 3499,
+          "image": "https://limitededt.in/cdn/shop/files/KH6728-1_7d707470-405a-43c7-8c84-2c2c06216bea.jpg?v=1791793343&width=2048",
+          "selectedSize": 8,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 9797,
+      "delivery": 0,
+      "total": 9797,
+      "status": "Shipped",
+      "createdAt": "2026-12-05T09:34:19.507Z",
+      "id": 9
+    },
+    {
+      "userId": 1,
+      "customer": {
+        "fullName": "arshad",
+        "email": "arshad@gmail.com",
+        "phone": "9745207781",
+        "address": "bnbnbnbnbnbn",
+        "city": "sffghju",
+        "pincode": "676123"
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": "ADIDAS VIRGINIA JELLYFISH",
+          "price": 5499,
+          "image": "https://limitededt.in/cdn/shop/files/KH6728-1_7d707470-405a-43c7-8c84-2c2c06216bea.jpg?v=1791793343&width=2048",
+          "selectedSize": 8,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 5499,
+      "delivery": 0,
+      "total": 5499,
+      "status": "Placed",
+      "createdAt": "2026-12-08T04:54:34.254Z",
+      "id": 10
+    }
+  ],
+  "deletedProducts": [],
+  "carts": [
+    {
+      "userId": 1,
+      "productId": 1,
+      "cartItemId": "1-8",
+      "name": "ADIDAS VIRGINIA JELLYFISH",
+      "category": "Men",
+      "price": 5499,
+      "image": "https://limitededt.in/cdn/shop/files/KH6728-1_7d707470-405a-43c7-8c84-2c2c06216bea.jpg?v=1791793343&width=2048",
+      "selectedSize": 8,
+      "quantity": 1,
+      "id": 1
+    }
+  ],
+  "wishlists": [],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Men"
+    },
+    {
+      "id": "2",
+      "name": "Women"
+    },
+    {
+      "id": "3",
+      "name": "Unisex"
+    },
+    {
+      "name": "Premium",
+      "id": "gB6ebyD"
+    },
+    {
+      "name": "kids",
+      "id": "pVNeXmJ"
+    },
+    {
+      "name": "abc",
+      "id": "OnTGkls"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@solestreet.com",
+      "password": "admin123"
+    }
+  ]
+}

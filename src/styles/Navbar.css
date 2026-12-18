@@ -1,0 +1,387 @@
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 0 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+
+  /* Fixed Navbar */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  transition: box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+  box-shadow: 0 5px 20px rgba(7, 61, 59, 0.06);
+}
+
+/* Prevent content from going behind Navbar */
+
+body {
+  padding-top: 85px;
+}
+
+/* Logo */
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: scale(1.04);
+}
+
+.logo-box {
+  width: 42px;
+  height: 42px;
+  background: #073d3b;
+  color: #b9f34a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.nav-logo:hover .logo-box {
+  background: #b9f34a;
+  color: #073d3b;
+  transform: rotate(-8deg);
+}
+
+.nav-logo h2 {
+  color: #073d3b;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.nav-logo h2 span {
+  color: #b9f34a;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  margin-left: 30px;
+  gap: 24px;
+}
+
+.nav-links a,
+.nav-links button {
+  text-decoration: none;
+  color: #444444;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+  padding: 8px 0;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.nav-links a::after,
+.nav-links button::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #b9f34a;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  color: #073d3b;
+}
+
+.nav-links a:hover::after,
+.nav-links button:hover::after {
+  width: 100%;
+}
+
+.nav-links a.active {
+  color: #073d3b;
+  background: #edf5e7;
+  padding: 10px 17px;
+  border-radius: 25px;
+}
+
+.nav-links a.active::after {
+  display: none;
+}
+
+/* Right Actions */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 22px;
+}
+
+/* Icons */
+
+.nav-icon {
+  border: none;
+  background: transparent;
+  color: #073d3b;
+  font-size: 27px;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-icon:hover {
+  transform: translateY(-4px) scale(1.12);
+  color: #8ab82e;
+}
+
+/* Cart & Wishlist */
+
+.cart-icon,
+.wishlist-nav-icon {
+  text-decoration: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.cart-icon:hover,
+.wishlist-nav-icon:hover {
+  transform: translateY(-4px) scale(1.12);
+}
+
+.cart-count,
+.wishlist-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.cart-count {
+  background: #b9f34a;
+  color: #073d3b;
+}
+
+.wishlist-count {
+  background: #e63946;
+  color: white;
+}
+
+.cart-icon:hover .cart-count,
+.wishlist-nav-icon:hover .wishlist-count {
+  transform: scale(1.2);
+}
+
+/* Sign In & Logout */
+
+.login-btn {
+  background: #073d3b;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #b9f34a;
+  color: #073d3b;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(7, 61, 59, 0.15);
+}
+
+/* User Menu */
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 15px;
+  white-space: nowrap;
+}
+
+.user-name {
+  color: #073d3b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.orders-nav-link {
+  color: #073d3b;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+  padding: 5px 0;
+  white-space: nowrap;
+}
+
+.orders-nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #b9f34a;
+  transition: width 0.3s ease;
+}
+
+.orders-nav-link:hover::after {
+  width: 100%;
+}
+
+.orders-nav-link:hover {
+  color: #8ab82e;
+}
+
+.nav-search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  padding: 5px 12px;
+  background: #fff;
+  width: 200px;
+}
+
+.nav-search input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 7px;
+  font-size: 13px;
+  background: transparent;
+}
+
+.nav-search button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 22px;
+  color: #222;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+  .nav-links {
+    margin-left: 15px;
+    gap: 16px;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px 4%;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-logo h2 {
+    font-size: 20px;
+  }
+
+  .logo-box {
+    width: 35px;
+    height: 35px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    font-size: 12px;
+  }
+
+  .login-btn {
+    padding: 9px 14px;
+  }
+
+  .user-menu {
+    gap: 8px;
+  }
+
+  .user-name {
+    font-size: 12px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar *,
+  .navbar *::before,
+  .navbar *::after {
+    transition: none !important;
+  }
+}
