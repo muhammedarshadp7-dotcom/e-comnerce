@@ -1,9 +1,10 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
 
 import { adminLogin } from "../../redux/adminAuthSlice";
+import { logout } from "../../redux/authSlice";
 
 import "../styles/AdminLogin.css";
 
@@ -18,9 +19,11 @@ function AdminLogin() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  if (isAuthenticated) {
-    navigate("/admin", { replace: true });
-  }
+  useEffect(() => {
+    if (isAuthenticated) {
+      navigate("/admin", { replace: true });
+    }
+  }, [isAuthenticated, navigate]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -30,6 +33,7 @@ function AdminLogin() {
     );
 
     if (adminLogin.fulfilled.match(result)) {
+      dispatch(logout());
       navigate("/admin", { replace: true });
     }
   };

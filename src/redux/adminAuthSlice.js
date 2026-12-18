@@ -50,15 +50,17 @@ const adminAuthSlice = createSlice({
         state.error = null;
       })
       .addCase(adminLogin.fulfilled, (state, action) => {
-        state.loading = false;
-        state.admin = action.payload;
-        state.isAuthenticated = true;
+  state.loading = false;
+  state.admin = action.payload;
+  state.isAuthenticated = true;
 
-        localStorage.setItem(
-          "soleStreetAdmin",
-          JSON.stringify(action.payload)
-        );
-      })
+  localStorage.removeItem("user");
+
+  localStorage.setItem(
+    "soleStreetAdmin",
+    JSON.stringify(action.payload)
+  );
+})
       .addCase(adminLogin.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
